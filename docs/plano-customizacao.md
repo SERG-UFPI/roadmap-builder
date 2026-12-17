@@ -34,7 +34,7 @@ A primeira entrega útil é a Fase I completa, com o gate P.G1, atravessando as 
 - **Contas no GitHub (definido):** clientes terão conta. Issues poderão ser atualizadas direto no GitHub, por preferência do dev, e o app refletirá a mudança; gestores e tech leads acompanham pelo app o estágio de todos os projetos no processo. A definir: que permissão o cliente terá nos repositórios.
 - **Preenchimento dos artefatos (definido):** formulários no app, com PDF e cópia versionada no repositório; o LaTeX vira modelo de saída. Em versão posterior, um agente no repositório poderá apoiar o preenchimento.
 - **Mudanças feitas direto no GitHub (definido):** o roadmap-builder sincroniza; aceita as de tarefas comuns e sinaliza divergência em gates e conclusões.
-- **Tecnologia (definido):** manter e evoluir FastAPI e React, revendo a hospedagem na Vercel por causa de webhooks, tarefas em segundo plano e GitLab on-premise.
+- **Tecnologia (definido):** manter e evoluir FastAPI e React, revendo a hospedagem (frontend na Vercel, backend no Render) por causa de webhooks, tarefas em segundo plano e GitLab on-premise.
 - **Criação do repositório (definido):** na Fase I, a partir do Template, para a demanda ter onde registrar issues. O roadmap-builder integra o Template e inicializa o projeto em alto nível: repositório, Project, campos, labels, milestones e issues.
 - **Repositório do roadmap-builder (definido):** hoje o remoto é `SERG-UFPI/roadmap-builder`; futuramente haverá fork.
 
